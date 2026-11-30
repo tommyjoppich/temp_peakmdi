@@ -126,5 +126,13 @@
     "description": "PEAK Jacobson Heavy Needle Holders - TC Inserts",
     "thumbnail": "Resource_Thumbnails/Jacobson brochure jpg.jpg",
     "resource": "Resource_PDFs/Catalogs/PEAK Jacobson_Heavy_Needle_Holders Brochure.pdf"
+  },
+  {
+    "id": "r738224",
+    "type": "pdf",
+    "title": "Cardiac Sucker - PEAK Brochure",
+    "description": "PEAK Cardiac Sucker Brochure",
+    "thumbnail": "Resource_Thumbnails/Cardiac sucker thumbnail.jpg",
+    "resource": "Resource_PDFs/Catalogs/PEAK_Cardiac_Sucker_Brochure_final.pdf"
   }
 ]
