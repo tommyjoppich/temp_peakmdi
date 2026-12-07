@@ -5032,13 +5032,13 @@
   },
   {
     "id": "036376",
-    "title": "PEAK Sump Sucker",
-    "sku": "Variable",
+    "title": "PEAK Cardiac Sump Sucker",
+    "sku": "33-1018",
     "category": "Legacy & Special Made Products",
     "subcategory": "Suction & Irrigation",
     "type": "Cardiac Sump Tips",
     "unitOfSale": "",
-    "categoryThree": "PEAK Sump Sucker",
+    "categoryThree": "33-1018: PEAK Cardiac Sump, Threaded Removable Round Poole Tip Ø6.3 × 30 mm, 48 Holes (6 × 8), Ø3.8mm End Opening, Straight Shaft Ø6 × 130mm, Hose Barb, Surgical Stainless Steel.",
     "image": "Sump Sucker PURE WHITE FINAL.png",
     "image2": "",
     "image3": "",
@@ -10474,6 +10474,20 @@
     "image": "33-1225 w tip.PNG",
     "image2": "",
     "image3": "33-1225 no tip.PNG",
+    "featured": false
+  },
+  {
+    "id": "748769",
+    "title": "PEAK Stainless Steel Hook",
+    "sku": "3324-0324PM-01",
+    "category": "Legacy & Special Made Products",
+    "subcategory": "Hooks",
+    "type": "",
+    "unitOfSale": "",
+    "categoryThree": "3324-0324PM-01: PEAK Stainless Steel Hook, 12\" Overall Length, 6.5\" Working Length.",
+    "image": "3324-0324PM-01.PNG",
+    "image2": "",
+    "image3": "",
     "featured": false
   }
 ]
