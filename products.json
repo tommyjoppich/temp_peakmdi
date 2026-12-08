@@ -7257,20 +7257,6 @@
     "featured": false
   },
   {
-    "id": "975022",
-    "title": "PEAK Cardiac Sucker, Medium Flat Handle",
-    "sku": "3324-1021",
-    "category": "Legacy & Special Made Products",
-    "subcategory": "Suction & Irrigation",
-    "type": "Cardiac Sucker & Tips",
-    "unitOfSale": "",
-    "categoryThree": "3324-1021: PEAK Cardiac Sucker, 5mm Diameter, 220mm (8.7\") Length, 45° Bend, Triangular Handle, Cardio Suction w/ 2.0 x 47mm Removable Fluted Tip and One Quarter Inch Christmas Tree Suction Hose Attachment.",
-    "image": "Medium Handle Cardiac Sucker.PNG",
-    "image2": "Medium Handle Cardiac sucker w tip removed.PNG",
-    "image3": "Cardiac sucker triangular handle.PNG",
-    "featured": false
-  },
-  {
     "id": "283941",
     "title": "PEAK Cogswell Suction Tube, 3mm",
     "sku": "variable",
@@ -10487,6 +10473,48 @@
     "categoryThree": "3324-0324PM-01: PEAK Stainless Steel Hook, 12\" Overall Length, 6.5\" Working Length.",
     "image": "3324-0324PM-01.PNG",
     "image2": "",
+    "image3": "",
+    "featured": false
+  },
+  {
+    "id": "352527",
+    "title": "PEAK Pediatric Suction, Perforated Non-Removable Tip.",
+    "sku": "3324-1073",
+    "category": "Legacy & Special Made Products",
+    "subcategory": "Suction & Irrigation",
+    "type": "Pediatric Suction",
+    "unitOfSale": "",
+    "categoryThree": "3324-1073: PEAK Pediatric Suction, 3mm Diameter, Perforated Non-Removable 20mm Long X 3mm Diameter Suction Tip,  12.5cm Working Length, 22cm Overall Length, 1/4” Hose Fitting.",
+    "image": "3324-1073.PNG",
+    "image2": "3324-1073 Handle.PNG",
+    "image3": "",
+    "featured": false
+  },
+  {
+    "id": "538794",
+    "title": "PEAK Pediatric Suction, Removable Poole Tip.",
+    "sku": "3324-1084",
+    "category": "Legacy & Special Made Products",
+    "subcategory": "Suction & Irrigation",
+    "type": "Pediatric Suction",
+    "unitOfSale": "",
+    "categoryThree": "3324-1084: PEAK Pediatric Suction, 4mm Diameter, 48mm Long X 7mm Diameter, 73 Hole Removable Poole Suction Tip, 12.5cm Working Length, 24cm Overall Length, 1/4” Hose Fitting",
+    "image": "3324-1084 tip on.PNG",
+    "image2": "3324-1084.PNG",
+    "image3": "",
+    "featured": false
+  },
+  {
+    "id": "648217",
+    "title": "PEAK Pediatric Suction, Perforated Removable Tip.",
+    "sku": "3324–1095",
+    "category": "Legacy & Special Made Products",
+    "subcategory": "Suction & Irrigation",
+    "type": "Pediatric Suction",
+    "unitOfSale": "",
+    "categoryThree": "3324–1095: PEAK Pediatric Suction, 5mm Diameter, Perforated Removable 47mm long X  Suction Tip, 12.5cm Working Length, 24cm Overall Length, 1/4” Hose Fitting",
+    "image": "3324–1095.PNG",
+    "image2": "3324–1095 handle.PNG",
     "image3": "",
     "featured": false
   }
